@@ -29,22 +29,21 @@ frekvensmultiplicerande sändare etc.
 
 För att illustrera funktionen hos olika block i ett blockschema används
 standardiserade symboler.
-Det finns ingen absolut standard för alla symboler, men vissa symboler är
-vanligt förekommande i radioteknisk litteratur och används i både
-internationella och svenska amatörradioprov.
+Det finns ingen absolut standard för alla symboler, men vissa är
+vanligt förekommande i radioteknisk litteratur.
 Symbolvalet kan variera något mellan olika källor, men huvudprincipen är
 att varje symbol ska tydligt visa funktionen hos det aktuella blocket.
 
 Nedan presenteras de vanligaste blockschemasymbolerna för de funktioner som
-förekommer i sändare och mottagare enligt CEPT T/R 61-02.
+förekommer i sändare och mottagare enligt kursplanen i CEPT T/R 61-02.
 Bild~\ssaref{fig:blockschemasymboler} visar en översikt över dessa symboler:
 
 \mediumtikz{
 \begin{circuitikz}[scale=0.8, every node/.style={scale=0.8}]
   % Row 1: Oscillator and Mixer
   \draw (0,0) rectangle (2,1.5);
-  \draw (1,0.75) node {OSC};
-  \draw[thick] (0.6,0.5) sin (0.9,0.7) cos (1.2,0.5) sin (1.5,0.3) cos (1.8,0.5);
+  \draw (1,1.15) node {OSC};
+  \draw[thick] (0.3,0.35) sin (0.6,0.6) cos (0.9,0.35) sin (1.2,0.1) cos (1.5,0.35);
   \draw (1,1.8) node[above] {\small Oscillator};
 
   \draw (3.5,0) circle (0.75);
@@ -83,27 +82,29 @@ Bild~\ssaref{fig:blockschemasymboler} visar en översikt över dessa symboler:
   % Row 3: AGC, Detector and Limiter
   \draw (0,-5) rectangle (2,-3.5);
   \draw (1,-4.25) node {AGC};
-  \draw (0,-3.3) node[above] {\small AGC};
+  \draw (1,-3.3) node[above] {\small Förstärkningsreglering};
 
   \draw (3.5,-5) rectangle (5.5,-3.5);
   \draw (4.5,-4.25) node {DET};
-  \draw (3.5,-3.3) node[above] {\small Detektor};
+  \draw (4.5,-3.3) node[above] {\small Detektor};
 
   \draw (7,-5) rectangle (9,-3.5);
   \draw (8,-4.25) node {LIM};
-  \draw (7,-3.3) node[above] {\small Begränsare};
+  \draw (8,-3.3) node[above] {\small Begränsare};
 
   % Row 3 continued: S-meter
   \draw (10,-5) rectangle (12,-3.5);
   \draw (11,-4.25) node {S};
-  \draw (10,-3.3) node[above] {\small S-meter};
+  \draw (11,-3.3) node[above] {\small S-meter};
 \end{circuitikz}
 }{Vanliga blockschemasymboler för sändare och mottagare}{fig:blockschemasymboler}
 
 \paragraph{Oscillator}
 En \emph{oscillator} (eng. \emph{oscillator}) representeras vanligen som en
 box med en vågsymbol eller sinuskurva inuti, ofta med frekvensangivelse.
-En variabel frekvensoscillator (VFO) kan ha en pil eller variabelmarkering.
+En \emph{variabel frekvensoscillator} (eng. \emph{variable frequency
+oscillator, VFO}) kan ha en pil eller variabelmarkering.
+\index{oscillator!variabel frekvens-}
 
 \paragraph{Blandare}
 En \emph{blandare} (eng. \emph{mixer}) representeras ofta som en cirkel eller
@@ -135,13 +136,13 @@ representeras som en box med multiplikationsfaktorn angiven (×2, ×3 etc.).
 
 \paragraph{Buffertsteg}
 Ett \emph{buffertsteg} (eng. \emph{buffer}) representeras ofta som en
-förstärkare men kan även markeras explicit som "Buffer" för att visa att
+förstärkare men kan även markeras explicit som \emph{Buffer} för att visa att
 dess huvudsyfte är isolering snarare än förstärkning.
 
 \paragraph{Drivsteg}
 Ett \emph{drivsteg} (eng. \emph{driver}) är en mellanförstärkare som driver
-ett slutsteg och representeras som en förstärkare med märkning "Driver" eller
-"DRV".
+ett slutsteg och representeras som en förstärkare med märkning
+\emph{Driver} eller \emph{DRV}.
 
 \paragraph{Utgångsfilter och matchning}
 \emph{Utgångsfilter} (eng. \emph{output filter}) och
@@ -150,7 +151,7 @@ filterboxar eller matchningsnätverk nära utgången.
 
 \paragraph{AGC}
 \emph{Automatisk förstärkningsreglering} (eng.
-\emph{Automatic Gain Control, AGC}) representeras ofta som en box med
+\emph{automatic gain control, AGC}) representeras ofta som en box med
 återkoppling till förstärkarsteg.
 
 \paragraph{S-meter och squelch}
@@ -161,8 +162,6 @@ egna block som tar insignal från detektorn eller mellanfrekvenssteg.
 En \emph{begränsare} (eng. \emph{limiter}) representeras som en box som
 begränsar signalamplituden, ofta före FM-detektorn.
 
-Blockschemasymbolerna som används i detta kapitel följer den praxis som
-används i SSA:s kursmaterial och övningsprov.
 Det är viktigt att känna igen olika varianter av symboler då olika
 läroböcker och scheman kan använda något olika representation, men där
 funktionen alltid ska framgå tydligt av sammanhanget och eventuell
